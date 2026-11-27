@@ -64,7 +64,5 @@ python main.py
 
 Maintained by **Namrata**.
 
-## Credits & Attribution
 
-Original project created by [Koushik Gupta](https://github.com/koushik-gupta/YouTube_Chatbot_using_RAG).
 
